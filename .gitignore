@@ -1,0 +1,17 @@
+# .NET build output
+**/bin/
+**/obj/
+
+# React / Vite
+**/node_modules/
+**/dist/
+
+# Local finance data
+*.db
+*.db-shm
+*.db-wal
+
+# Editors and local environment
+.vs/
+.idea/
+.env.local
